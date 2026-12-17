@@ -1,16 +1,63 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>w3-final-src</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <header></header>
-    <main></main>
-    <footer></footer>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fragments - Contact</title>
+</head>
+
+<body>
+  <header>
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <a href="./index.html" class="btn btn-ghost h-auto hidden lg:flex">
+          <img src="./src/assets/images/Fragments_logo.png" alt="Fragments" class="h-14 w-auto">
+        </a>
+        <div class="dropdown lg:hidden">
+          <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+            <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
+            </svg>
+          </div>
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+            <li><a href="./index.html">Accueil</a></li>
+            <li><a href="./jeu.html">Le jeu</a></li>
+            <li><a href="./contact.html" class="menu-active">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="navbar-center">
+        <a href="./index.html" class="btn btn-ghost h-auto lg:hidden">
+          <img src="./src/assets/images/Fragments_logo.png" alt="Fragments" class="h-20 w-auto">
+        </a>
+        <ul class="menu menu-horizontal gap-1 hidden lg:flex">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./jeu.html">Le jeu</a></li>
+          <li><a href="./contact.html" class="menu-active">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end gap-3">
+        <input type="checkbox" value="autumn" class="toggle toggle-lg theme-controller" />
+        <button id="bouton-son" class="btn btn-ghost btn-circle" aria-label="Activer ou couper le son">
+          <span class="text-xl flex items-center justify-center">
+            <span class="icon-volume-2"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main></main>
+  <footer class="footer footer-center bg-base-200 text-base-content p-4">
+    <p>
+      Projet étudiant réalisé par Cyrine Ghiat.<br>
+      Techniques d'intégration multimédia, Collège Montmorency.<br>
+      Non affilié aux titulaires des droits.
+    </p>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>
