@@ -1,6 +1,8 @@
 import './style.css'
-import './gsap'
 import "./contact.js"
+import { gsapAnimations } from "./gsap.js"
+
+gsapAnimations()
 
 const interrupteur = document.querySelector(".theme-controller")
 
