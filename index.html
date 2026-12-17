@@ -12,7 +12,10 @@
   <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
-        <div class="dropdown">
+        <a href="./index.html" class="btn btn-ghost h-auto hidden lg:flex">
+          <img src="./src/assets/images/Fragments_logo.png" alt="Fragments" class="h-14 w-auto">
+        </a>
+        <div class="dropdown lg:hidden">
           <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
             <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
               stroke="currentColor">
@@ -27,9 +30,14 @@
         </div>
       </div>
       <div class="navbar-center">
-        <a href="./index.html" class="btn btn-ghost h-auto">
+        <a href="./index.html" class="btn btn-ghost h-auto lg:hidden">
           <img src="./src/assets/images/Fragments_logo.png" alt="Fragments" class="h-20 w-auto">
         </a>
+        <ul class="menu menu-horizontal gap-1 hidden lg:flex">
+          <li><a href="./index.html" class="menu-active">Accueil</a></li>
+          <li><a href="./jeu.html">Le jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
       </div>
       <div class="navbar-end gap-3">
         <input type="checkbox" value="autumn" class="toggle toggle-lg theme-controller" />
