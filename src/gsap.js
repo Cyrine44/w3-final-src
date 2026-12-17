@@ -23,7 +23,6 @@ export function gsapAnimations() {
         })
     }
 
-    // ScrollTrigger 2 : le widget apparaît au défilement
     if (document.querySelector("#widget")) {
         gsap.from("#widget", {
             opacity: 0,
