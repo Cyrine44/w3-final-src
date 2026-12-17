@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "@fontsource/special-elite/400.css"; 
 @import "@fontsource/rock-salt/400.css";
+@import "lucide-static/font/lucide.css";
 
 @plugin "daisyui" {
   themes: halloween --default --prefersdark, autumn;
