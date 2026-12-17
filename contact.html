@@ -49,7 +49,31 @@
       </div>
     </div>
   </header>
-  <main></main>
+  <main class="p-6 max-w-xl mx-auto">
+    <h1 class="font-titre text-3xl mb-6">Contact</h1>
+
+    <form id="formulaire-contact" class="flex flex-col gap-4">
+
+      <label class="floating-label">
+        <span>Courriel</span>
+        <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+      </label>
+
+      <label class="floating-label">
+        <span>Sujet</span>
+        <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+      </label>
+
+      <label class="floating-label">
+        <span>Message</span>
+        <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+      </label>
+
+      <button type="submit" class="btn btn-primary">Envoyer</button>
+
+      <div id="retour-envoi" role="alert"></div>
+    </form>
+  </main>
   <footer class="footer footer-center bg-base-200 text-base-content p-4">
     <p>
       Projet étudiant réalisé par Cyrine Ghiat.<br>
