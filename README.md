@@ -2,7 +2,7 @@
 
 Microsite de lancement du jeu d'horreur **Fragments** (projet final, cours Web 3, Techniques d'intégration multimédia, Collège Montmorency).
 
-Site en ligne : ...
+Site en ligne : [...](https://cyrine44.github.io/fragments-site/)
 
 Jeu sur itch.io : https://cyrine44.itch.io/fragments
 
